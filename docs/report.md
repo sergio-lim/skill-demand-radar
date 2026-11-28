@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-11-27
+# Skill Demand Radar — 2026-11-28
 
-- Jobs: **199**
+- Jobs: **194**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-11-26
+- Compared with: 2026-11-27
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 56 | 28% | ↑ 1 |
-| 2 | ci/cd | 36 | 18% | ↓ 1 |
-| 3 | llm | 32 | 16% | ↓ 3 |
-| 4 | sql | 32 | 16% | → 0 |
-| 5 | azure | 31 | 16% | ↑ 8 |
-| 6 | devops | 31 | 16% | ↑ 7 |
-| 7 | aws | 27 | 14% | ↓ 6 |
-| 8 | kubernetes | 26 | 13% | ↑ 8 |
-| 9 | gcp | 21 | 11% | ↑ 2 |
-| 10 | typescript | 21 | 11% | ↓ 1 |
-| 11 | java | 19 | 10% | ↑ 9 |
-| 12 | agile | 18 | 9% | → 0 |
-| 13 | terraform | 18 | 9% | ↓ 5 |
-| 14 | git | 17 | 9% | ↓ 1 |
-| 15 | rest | 14 | 7% | ↑ 5 |
+| 1 | python | 71 | 37% | ↑ 15 |
+| 2 | llm | 39 | 20% | ↑ 7 |
+| 3 | aws | 38 | 20% | ↑ 11 |
+| 4 | sql | 34 | 18% | ↑ 2 |
+| 5 | typescript | 30 | 15% | ↑ 9 |
+| 6 | ci/cd | 29 | 15% | ↓ 7 |
+| 7 | azure | 28 | 14% | ↓ 3 |
+| 8 | react | 24 | 12% | ↑ 12 |
+| 9 | agile | 23 | 12% | ↑ 5 |
+| 10 | gcp | 23 | 12% | ↑ 2 |
+| 11 | java | 23 | 12% | ↑ 4 |
+| 12 | devops | 22 | 11% | ↓ 9 |
+| 13 | javascript | 18 | 9% | ↑ 5 |
+| 14 | c++ | 15 | 8% | ↑ 8 |
+| 15 | kubernetes | 15 | 8% | ↓ 11 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 47 |
-| ml/ai | 35 |
-| mobile | 23 |
-| backend | 20 |
-| data | 18 |
-| product | 16 |
-| other | 13 |
-| frontend | 11 |
-| fullstack | 10 |
-| qa | 5 |
+| ml/ai | 50 |
+| backend | 29 |
+| devops | 25 |
+| mobile | 24 |
+| frontend | 16 |
+| data | 15 |
+| fullstack | 13 |
+| other | 10 |
+| product | 6 |
+| design | 3 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 32 |
-| Us Only | 31 |
-| France | 25 |
-| United Kingdom | 23 |
-| Switzerland | 20 |
-| Netherlands | 16 |
-| Remote | 10 |
-| Unknown | 8 |
-| Uk Only | 5 |
-| Bern | 4 |
+| France | 30 |
+| United Kingdom | 29 |
+| Germany | 28 |
+| Us Only | 28 |
+| Switzerland | 22 |
+| Netherlands | 13 |
+| Remote | 12 |
+| Lausanne | 5 |
+| Canada | 4 |
+| Uk Only | 4 |
 
 ---
 
