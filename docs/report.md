@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-11-28
+# Skill Demand Radar — 2026-11-29
 
-- Jobs: **194**
+- Jobs: **210**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-11-27
+- Compared with: 2026-11-28
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 71 | 37% | ↑ 15 |
-| 2 | llm | 39 | 20% | ↑ 7 |
-| 3 | aws | 38 | 20% | ↑ 11 |
-| 4 | sql | 34 | 18% | ↑ 2 |
-| 5 | typescript | 30 | 15% | ↑ 9 |
-| 6 | ci/cd | 29 | 15% | ↓ 7 |
-| 7 | azure | 28 | 14% | ↓ 3 |
-| 8 | react | 24 | 12% | ↑ 12 |
-| 9 | agile | 23 | 12% | ↑ 5 |
-| 10 | gcp | 23 | 12% | ↑ 2 |
-| 11 | java | 23 | 12% | ↑ 4 |
-| 12 | devops | 22 | 11% | ↓ 9 |
-| 13 | javascript | 18 | 9% | ↑ 5 |
-| 14 | c++ | 15 | 8% | ↑ 8 |
-| 15 | kubernetes | 15 | 8% | ↓ 11 |
+| 1 | python | 86 | 41% | ↑ 15 |
+| 2 | llm | 45 | 21% | ↑ 6 |
+| 3 | sql | 44 | 21% | ↑ 10 |
+| 4 | aws | 40 | 19% | ↑ 2 |
+| 5 | typescript | 36 | 17% | ↑ 6 |
+| 6 | azure | 30 | 14% | ↑ 2 |
+| 7 | ci/cd | 28 | 13% | ↓ 1 |
+| 8 | kubernetes | 27 | 13% | ↑ 12 |
+| 9 | gcp | 26 | 12% | ↑ 3 |
+| 10 | devops | 23 | 11% | ↑ 1 |
+| 11 | react | 23 | 11% | ↓ 1 |
+| 12 | node | 22 | 10% | ↑ 7 |
+| 13 | terraform | 22 | 10% | ↑ 7 |
+| 14 | agile | 21 | 10% | ↓ 2 |
+| 15 | postgres | 21 | 10% | ↑ 10 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 50 |
-| backend | 29 |
+| ml/ai | 56 |
+| data | 27 |
+| backend | 25 |
 | devops | 25 |
-| mobile | 24 |
-| frontend | 16 |
-| data | 15 |
-| fullstack | 13 |
-| other | 10 |
-| product | 6 |
-| design | 3 |
+| frontend | 17 |
+| mobile | 17 |
+| fullstack | 15 |
+| product | 11 |
+| other | 9 |
+| design | 4 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| France | 30 |
-| United Kingdom | 29 |
-| Germany | 28 |
-| Us Only | 28 |
-| Switzerland | 22 |
-| Netherlands | 13 |
-| Remote | 12 |
-| Lausanne | 5 |
-| Canada | 4 |
-| Uk Only | 4 |
+| Us Only | 32 |
+| Germany | 30 |
+| France | 25 |
+| Switzerland | 23 |
+| United Kingdom | 21 |
+| Netherlands | 17 |
+| Remote | 14 |
+| Unknown | 10 |
+| Canada | 5 |
+| Uk Only | 5 |
 
 ---
 
