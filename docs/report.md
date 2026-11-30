@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-11-29
+# Skill Demand Radar — 2026-11-30
 
-- Jobs: **210**
+- Jobs: **167**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-11-28
+- Compared with: 2026-11-29
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 86 | 41% | ↑ 15 |
-| 2 | llm | 45 | 21% | ↑ 6 |
-| 3 | sql | 44 | 21% | ↑ 10 |
-| 4 | aws | 40 | 19% | ↑ 2 |
-| 5 | typescript | 36 | 17% | ↑ 6 |
-| 6 | azure | 30 | 14% | ↑ 2 |
-| 7 | ci/cd | 28 | 13% | ↓ 1 |
-| 8 | kubernetes | 27 | 13% | ↑ 12 |
-| 9 | gcp | 26 | 12% | ↑ 3 |
-| 10 | devops | 23 | 11% | ↑ 1 |
-| 11 | react | 23 | 11% | ↓ 1 |
-| 12 | node | 22 | 10% | ↑ 7 |
-| 13 | terraform | 22 | 10% | ↑ 7 |
-| 14 | agile | 21 | 10% | ↓ 2 |
-| 15 | postgres | 21 | 10% | ↑ 10 |
+| 1 | python | 54 | 32% | ↓ 32 |
+| 2 | aws | 39 | 23% | ↓ 1 |
+| 3 | ci/cd | 38 | 23% | ↑ 10 |
+| 4 | llm | 36 | 22% | ↓ 9 |
+| 5 | sql | 29 | 17% | ↓ 15 |
+| 6 | kubernetes | 28 | 17% | ↑ 1 |
+| 7 | azure | 25 | 15% | ↓ 5 |
+| 8 | devops | 24 | 14% | ↑ 1 |
+| 9 | terraform | 24 | 14% | ↑ 2 |
+| 10 | typescript | 23 | 14% | ↓ 13 |
+| 11 | react | 21 | 13% | ↓ 2 |
+| 12 | docker | 17 | 10% | ↑ 3 |
+| 13 | java | 16 | 10% | ↓ 4 |
+| 14 | snowflake | 16 | 10% | → 0 |
+| 15 | gcp | 15 | 9% | ↓ 11 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 56 |
-| data | 27 |
-| backend | 25 |
-| devops | 25 |
-| frontend | 17 |
-| mobile | 17 |
-| fullstack | 15 |
+| ml/ai | 39 |
+| devops | 29 |
+| backend | 21 |
+| data | 21 |
+| mobile | 14 |
+| fullstack | 12 |
 | product | 11 |
-| other | 9 |
-| design | 4 |
+| frontend | 9 |
+| other | 6 |
+| qa | 3 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 32 |
-| Germany | 30 |
-| France | 25 |
-| Switzerland | 23 |
-| United Kingdom | 21 |
-| Netherlands | 17 |
-| Remote | 14 |
-| Unknown | 10 |
-| Canada | 5 |
-| Uk Only | 5 |
+| Us Only | 29 |
+| Germany | 21 |
+| Netherlands | 20 |
+| United Kingdom | 14 |
+| Switzerland | 13 |
+| Remote | 12 |
+| France | 11 |
+| United States | 7 |
+| Uk Only | 6 |
+| Bern | 5 |
 
 ---
 
