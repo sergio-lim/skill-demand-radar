@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-02
+# Skill Demand Radar — 2026-12-03
 
-- Jobs: **212**
+- Jobs: **184**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-11-30
+- Compared with: 2026-12-02
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 70 | 33% | ↑ 16 |
-| 2 | llm | 50 | 24% | ↑ 14 |
-| 3 | typescript | 42 | 20% | ↑ 19 |
-| 4 | ci/cd | 35 | 17% | ↓ 3 |
-| 5 | aws | 34 | 16% | ↓ 5 |
-| 6 | sql | 29 | 14% | → 0 |
-| 7 | kubernetes | 24 | 11% | ↓ 4 |
-| 8 | gcp | 23 | 11% | ↑ 8 |
-| 9 | linux | 21 | 10% | ↑ 8 |
-| 10 | devops | 18 | 8% | ↓ 6 |
-| 11 | git | 18 | 8% | ↑ 8 |
-| 12 | azure | 17 | 8% | ↓ 8 |
-| 13 | node | 17 | 8% | ↑ 6 |
-| 14 | rag | 17 | 8% | ↑ 10 |
-| 15 | react | 17 | 8% | ↓ 4 |
+| 1 | python | 66 | 36% | ↓ 4 |
+| 2 | llm | 45 | 24% | ↓ 5 |
+| 3 | aws | 38 | 21% | ↑ 4 |
+| 4 | kubernetes | 28 | 15% | ↑ 4 |
+| 5 | typescript | 28 | 15% | ↓ 14 |
+| 6 | devops | 26 | 14% | ↑ 8 |
+| 7 | sql | 26 | 14% | ↓ 3 |
+| 8 | ci/cd | 23 | 12% | ↓ 12 |
+| 9 | azure | 22 | 12% | ↑ 5 |
+| 10 | postgres | 21 | 11% | ↑ 5 |
+| 11 | gcp | 20 | 11% | ↓ 3 |
+| 12 | terraform | 20 | 11% | ↑ 6 |
+| 13 | react | 19 | 10% | ↑ 2 |
+| 14 | snowflake | 19 | 10% | ↑ 5 |
+| 15 | linux | 17 | 9% | ↓ 4 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 42 |
-| mobile | 30 |
-| devops | 29 |
-| product | 27 |
-| backend | 25 |
-| data | 19 |
-| fullstack | 16 |
-| frontend | 15 |
-| qa | 4 |
-| other | 3 |
+| ml/ai | 44 |
+| devops | 27 |
+| fullstack | 20 |
+| backend | 19 |
+| data | 18 |
+| product | 18 |
+| mobile | 11 |
+| other | 8 |
+| design | 7 |
+| frontend | 7 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Netherlands | 42 |
-| Germany | 32 |
-| Us Only | 28 |
-| United Kingdom | 25 |
+| Germany | 35 |
+| France | 22 |
+| Netherlands | 20 |
+| United Kingdom | 19 |
+| Us Only | 18 |
 | Switzerland | 17 |
-| France | 11 |
+| Unknown | 12 |
 | Remote | 7 |
-| Unknown | 7 |
 | Canada | 6 |
-| Uk Only | 6 |
+| Uk Only | 5 |
 
 ---
 
