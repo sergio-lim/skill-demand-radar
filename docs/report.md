@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-03
+# Skill Demand Radar — 2026-12-04
 
-- Jobs: **184**
+- Jobs: **172**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-02
+- Compared with: 2026-12-03
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 66 | 36% | ↓ 4 |
-| 2 | llm | 45 | 24% | ↓ 5 |
-| 3 | aws | 38 | 21% | ↑ 4 |
-| 4 | kubernetes | 28 | 15% | ↑ 4 |
-| 5 | typescript | 28 | 15% | ↓ 14 |
-| 6 | devops | 26 | 14% | ↑ 8 |
-| 7 | sql | 26 | 14% | ↓ 3 |
-| 8 | ci/cd | 23 | 12% | ↓ 12 |
-| 9 | azure | 22 | 12% | ↑ 5 |
-| 10 | postgres | 21 | 11% | ↑ 5 |
-| 11 | gcp | 20 | 11% | ↓ 3 |
-| 12 | terraform | 20 | 11% | ↑ 6 |
-| 13 | react | 19 | 10% | ↑ 2 |
-| 14 | snowflake | 19 | 10% | ↑ 5 |
-| 15 | linux | 17 | 9% | ↓ 4 |
+| 1 | python | 57 | 33% | ↓ 9 |
+| 2 | aws | 37 | 22% | ↓ 1 |
+| 3 | ci/cd | 33 | 19% | ↑ 10 |
+| 4 | azure | 31 | 18% | ↑ 9 |
+| 5 | sql | 28 | 16% | ↑ 2 |
+| 6 | llm | 24 | 14% | ↓ 21 |
+| 7 | devops | 23 | 13% | ↓ 3 |
+| 8 | kubernetes | 22 | 13% | ↓ 6 |
+| 9 | agile | 20 | 12% | ↑ 8 |
+| 10 | docker | 19 | 11% | ↑ 4 |
+| 11 | typescript | 19 | 11% | ↓ 9 |
+| 12 | gcp | 18 | 10% | ↓ 2 |
+| 13 | git | 17 | 10% | ↑ 8 |
+| 14 | java | 17 | 10% | ↑ 5 |
+| 15 | rest | 16 | 9% | ↑ 8 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 44 |
-| devops | 27 |
-| fullstack | 20 |
-| backend | 19 |
-| data | 18 |
-| product | 18 |
-| mobile | 11 |
-| other | 8 |
-| design | 7 |
-| frontend | 7 |
+| devops | 34 |
+| backend | 31 |
+| ml/ai | 31 |
+| other | 13 |
+| fullstack | 12 |
+| data | 9 |
+| design | 9 |
+| mobile | 9 |
+| qa | 9 |
+| product | 8 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 35 |
-| France | 22 |
-| Netherlands | 20 |
-| United Kingdom | 19 |
-| Us Only | 18 |
-| Switzerland | 17 |
-| Unknown | 12 |
+| Germany | 28 |
+| Us Only | 25 |
+| United Kingdom | 23 |
+| Netherlands | 21 |
+| Switzerland | 14 |
+| France | 11 |
+| Unknown | 8 |
 | Remote | 7 |
-| Canada | 6 |
-| Uk Only | 5 |
+| Europe | 5 |
+| Nantes | 3 |
 
 ---
 
