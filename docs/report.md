@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-04
+# Skill Demand Radar — 2026-12-05
 
-- Jobs: **172**
+- Jobs: **199**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-03
+- Compared with: 2026-12-04
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 57 | 33% | ↓ 9 |
-| 2 | aws | 37 | 22% | ↓ 1 |
-| 3 | ci/cd | 33 | 19% | ↑ 10 |
-| 4 | azure | 31 | 18% | ↑ 9 |
-| 5 | sql | 28 | 16% | ↑ 2 |
-| 6 | llm | 24 | 14% | ↓ 21 |
-| 7 | devops | 23 | 13% | ↓ 3 |
-| 8 | kubernetes | 22 | 13% | ↓ 6 |
-| 9 | agile | 20 | 12% | ↑ 8 |
-| 10 | docker | 19 | 11% | ↑ 4 |
-| 11 | typescript | 19 | 11% | ↓ 9 |
-| 12 | gcp | 18 | 10% | ↓ 2 |
-| 13 | git | 17 | 10% | ↑ 8 |
-| 14 | java | 17 | 10% | ↑ 5 |
-| 15 | rest | 16 | 9% | ↑ 8 |
+| 1 | python | 56 | 28% | ↓ 1 |
+| 2 | sql | 48 | 24% | ↑ 20 |
+| 3 | azure | 28 | 14% | ↓ 3 |
+| 4 | linux | 28 | 14% | ↑ 14 |
+| 5 | aws | 26 | 13% | ↓ 11 |
+| 6 | devops | 23 | 12% | → 0 |
+| 7 | gcp | 20 | 10% | ↑ 2 |
+| 8 | llm | 20 | 10% | ↓ 4 |
+| 9 | kubernetes | 18 | 9% | ↓ 4 |
+| 10 | ci/cd | 16 | 8% | ↓ 17 |
+| 11 | agile | 14 | 7% | ↓ 6 |
+| 12 | openai | 13 | 7% | ↑ 1 |
+| 13 | terraform | 13 | 7% | ↑ 2 |
+| 14 | express | 12 | 6% | ↑ 10 |
+| 15 | git | 11 | 6% | ↓ 6 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 34 |
-| backend | 31 |
-| ml/ai | 31 |
-| other | 13 |
-| fullstack | 12 |
-| data | 9 |
-| design | 9 |
-| mobile | 9 |
-| qa | 9 |
-| product | 8 |
+| ml/ai | 46 |
+| other | 36 |
+| devops | 30 |
+| backend | 21 |
+| mobile | 18 |
+| data | 14 |
+| product | 12 |
+| fullstack | 8 |
+| design | 7 |
+| qa | 4 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 28 |
-| Us Only | 25 |
-| United Kingdom | 23 |
-| Netherlands | 21 |
-| Switzerland | 14 |
-| France | 11 |
+| United Kingdom | 36 |
+| Us Only | 32 |
+| Netherlands | 29 |
+| France | 22 |
+| Germany | 20 |
+| Switzerland | 19 |
 | Unknown | 8 |
-| Remote | 7 |
+| Remote | 6 |
 | Europe | 5 |
-| Nantes | 3 |
+| Canada | 4 |
 
 ---
 
