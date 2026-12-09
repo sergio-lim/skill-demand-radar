@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-08
+# Skill Demand Radar — 2026-12-09
 
-- Jobs: **206**
+- Jobs: **186**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-07
+- Compared with: 2026-12-08
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 62 | 30% | ↓ 4 |
-| 2 | ci/cd | 45 | 22% | ↓ 2 |
-| 3 | llm | 39 | 19% | ↑ 3 |
-| 4 | gcp | 37 | 18% | ↑ 15 |
-| 5 | azure | 35 | 17% | ↑ 9 |
-| 6 | sql | 35 | 17% | ↓ 1 |
-| 7 | aws | 33 | 16% | ↓ 8 |
-| 8 | kubernetes | 31 | 15% | ↓ 10 |
-| 9 | devops | 30 | 15% | ↓ 9 |
-| 10 | terraform | 26 | 13% | ↑ 2 |
-| 11 | agile | 24 | 12% | ↑ 2 |
-| 12 | docker | 24 | 12% | ↓ 5 |
-| 13 | typescript | 22 | 11% | ↓ 4 |
-| 14 | git | 20 | 10% | ↑ 1 |
-| 15 | snowflake | 20 | 10% | ↑ 13 |
+| 1 | python | 60 | 32% | ↓ 2 |
+| 2 | aws | 42 | 23% | ↑ 9 |
+| 3 | ci/cd | 42 | 23% | ↓ 3 |
+| 4 | kubernetes | 40 | 22% | ↑ 9 |
+| 5 | azure | 36 | 19% | ↑ 1 |
+| 6 | llm | 34 | 18% | ↓ 5 |
+| 7 | devops | 33 | 18% | ↑ 3 |
+| 8 | sql | 30 | 16% | ↓ 5 |
+| 9 | terraform | 29 | 16% | ↑ 3 |
+| 10 | docker | 25 | 13% | ↑ 1 |
+| 11 | linux | 24 | 13% | ↑ 10 |
+| 12 | gcp | 22 | 12% | ↓ 15 |
+| 13 | grafana | 22 | 12% | ↑ 5 |
+| 14 | git | 20 | 11% | → 0 |
+| 15 | agile | 18 | 10% | ↓ 6 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 45 |
-| devops | 34 |
-| data | 24 |
-| product | 24 |
-| backend | 21 |
-| mobile | 14 |
-| other | 13 |
-| design | 10 |
-| qa | 9 |
-| fullstack | 7 |
+| devops | 47 |
+| ml/ai | 40 |
+| backend | 24 |
+| product | 16 |
+| data | 11 |
+| frontend | 11 |
+| other | 10 |
+| fullstack | 8 |
+| design | 7 |
+| qa | 7 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| United Kingdom | 28 |
+| Germany | 27 |
 | Us Only | 26 |
-| Switzerland | 23 |
-| France | 22 |
-| Germany | 22 |
-| Netherlands | 21 |
-| Europe | 12 |
-| Remote | 11 |
-| United States | 6 |
-| Asia | 5 |
+| Switzerland | 18 |
+| France | 17 |
+| United Kingdom | 15 |
+| Netherlands | 14 |
+| Europe | 13 |
+| Remote | 7 |
+| Canada | 6 |
+| Nederland | 4 |
 
 ---
 
