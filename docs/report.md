@@ -1,57 +1,57 @@
-# Skill Demand Radar — 2026-12-10
+# Skill Demand Radar — 2026-12-11
 
-- Jobs: **187**
+- Jobs: **177**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-09
+- Compared with: 2026-12-10
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 45 | 24% | ↓ 15 |
-| 2 | llm | 41 | 22% | ↑ 7 |
-| 3 | aws | 37 | 20% | ↓ 5 |
-| 4 | kubernetes | 33 | 18% | ↓ 7 |
-| 5 | azure | 28 | 15% | ↓ 8 |
-| 6 | ci/cd | 28 | 15% | ↓ 14 |
-| 7 | sql | 25 | 13% | ↓ 5 |
-| 8 | gcp | 21 | 11% | ↓ 1 |
-| 9 | linux | 19 | 10% | ↓ 5 |
-| 10 | terraform | 18 | 10% | ↓ 11 |
-| 11 | agile | 16 | 9% | ↓ 2 |
-| 12 | devops | 15 | 8% | ↓ 18 |
-| 13 | docker | 15 | 8% | ↓ 10 |
-| 14 | grafana | 15 | 8% | ↓ 7 |
-| 15 | ruby | 14 | 7% | ↑ 11 |
+| 1 | python | 59 | 33% | ↑ 14 |
+| 2 | ci/cd | 40 | 23% | ↑ 12 |
+| 3 | aws | 39 | 22% | ↑ 2 |
+| 4 | kubernetes | 34 | 19% | ↑ 1 |
+| 5 | linux | 34 | 19% | ↑ 15 |
+| 6 | llm | 28 | 16% | ↓ 13 |
+| 7 | devops | 25 | 14% | ↑ 10 |
+| 8 | sql | 25 | 14% | → 0 |
+| 9 | azure | 23 | 13% | ↓ 5 |
+| 10 | git | 22 | 12% | ↑ 9 |
+| 11 | typescript | 22 | 12% | ↑ 8 |
+| 12 | agile | 21 | 12% | ↑ 5 |
+| 13 | c++ | 19 | 11% | ↑ 13 |
+| 14 | docker | 19 | 11% | ↑ 4 |
+| 15 | gcp | 18 | 10% | ↓ 3 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 45 |
-| devops | 27 |
-| backend | 22 |
-| product | 20 |
-| data | 14 |
-| design | 14 |
-| mobile | 13 |
-| other | 9 |
-| frontend | 8 |
-| fullstack | 8 |
+| devops | 35 |
+| ml/ai | 33 |
+| backend | 26 |
+| data | 18 |
+| fullstack | 16 |
+| product | 12 |
+| frontend | 10 |
+| other | 8 |
+| mobile | 7 |
+| design | 6 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 32 |
-| Us Only | 26 |
-| United Kingdom | 25 |
-| Netherlands | 22 |
-| Unknown | 14 |
-| France | 12 |
-| Remote | 12 |
-| Europe | 9 |
-| Switzerland | 7 |
+| Us Only | 27 |
+| United Kingdom | 23 |
+| Germany | 22 |
+| France | 16 |
+| Remote | 13 |
+| Nederland | 12 |
+| Switzerland | 10 |
+| Lausanne | 9 |
+| Netherlands | 9 |
 | Uk Only | 6 |
 
 ---
