@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-11
+# Skill Demand Radar — 2026-12-12
 
-- Jobs: **177**
+- Jobs: **201**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-10
+- Compared with: 2026-12-11
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 59 | 33% | ↑ 14 |
-| 2 | ci/cd | 40 | 23% | ↑ 12 |
-| 3 | aws | 39 | 22% | ↑ 2 |
-| 4 | kubernetes | 34 | 19% | ↑ 1 |
-| 5 | linux | 34 | 19% | ↑ 15 |
-| 6 | llm | 28 | 16% | ↓ 13 |
-| 7 | devops | 25 | 14% | ↑ 10 |
-| 8 | sql | 25 | 14% | → 0 |
-| 9 | azure | 23 | 13% | ↓ 5 |
-| 10 | git | 22 | 12% | ↑ 9 |
-| 11 | typescript | 22 | 12% | ↑ 8 |
-| 12 | agile | 21 | 12% | ↑ 5 |
-| 13 | c++ | 19 | 11% | ↑ 13 |
-| 14 | docker | 19 | 11% | ↑ 4 |
-| 15 | gcp | 18 | 10% | ↓ 3 |
+| 1 | python | 58 | 29% | ↓ 1 |
+| 2 | aws | 40 | 20% | ↑ 1 |
+| 3 | kubernetes | 38 | 19% | ↑ 4 |
+| 4 | llm | 34 | 17% | ↑ 6 |
+| 5 | sql | 33 | 16% | ↑ 8 |
+| 6 | ci/cd | 24 | 12% | ↓ 16 |
+| 7 | docker | 24 | 12% | ↑ 5 |
+| 8 | azure | 22 | 11% | ↓ 1 |
+| 9 | gcp | 21 | 10% | ↑ 3 |
+| 10 | devops | 20 | 10% | ↓ 5 |
+| 11 | java | 20 | 10% | ↑ 3 |
+| 12 | html | 18 | 9% | ↑ 7 |
+| 13 | linux | 18 | 9% | ↓ 16 |
+| 14 | ruby | 18 | 9% | ↑ 14 |
+| 15 | javascript | 17 | 8% | ↑ 9 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 35 |
-| ml/ai | 33 |
-| backend | 26 |
-| data | 18 |
-| fullstack | 16 |
-| product | 12 |
-| frontend | 10 |
-| other | 8 |
-| mobile | 7 |
-| design | 6 |
+| ml/ai | 44 |
+| backend | 42 |
+| devops | 27 |
+| product | 18 |
+| frontend | 17 |
+| other | 12 |
+| data | 11 |
+| fullstack | 9 |
+| mobile | 9 |
+| qa | 7 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 27 |
-| United Kingdom | 23 |
-| Germany | 22 |
-| France | 16 |
-| Remote | 13 |
-| Nederland | 12 |
-| Switzerland | 10 |
-| Lausanne | 9 |
-| Netherlands | 9 |
-| Uk Only | 6 |
+| Germany | 26 |
+| United Kingdom | 26 |
+| Us Only | 24 |
+| France | 22 |
+| Netherlands | 19 |
+| Switzerland | 18 |
+| Unknown | 18 |
+| Remote | 16 |
+| Uk Only | 5 |
+| Bordeaux | 3 |
 
 ---
 
