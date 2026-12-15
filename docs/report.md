@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-13
+# Skill Demand Radar — 2026-12-15
 
-- Jobs: **196**
+- Jobs: **206**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-12
+- Compared with: 2026-12-13
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 62 | 32% | ↑ 4 |
-| 2 | sql | 39 | 20% | ↑ 6 |
-| 3 | ci/cd | 37 | 19% | ↑ 13 |
-| 4 | aws | 34 | 17% | ↓ 6 |
-| 5 | llm | 30 | 15% | ↓ 4 |
-| 6 | linux | 24 | 12% | ↑ 6 |
-| 7 | azure | 22 | 11% | → 0 |
-| 8 | kubernetes | 20 | 10% | ↓ 18 |
-| 9 | gcp | 18 | 9% | ↓ 3 |
-| 10 | terraform | 18 | 9% | ↑ 1 |
-| 11 | devops | 17 | 9% | ↓ 3 |
-| 12 | docker | 16 | 8% | ↓ 8 |
-| 13 | agile | 15 | 8% | ↑ 3 |
-| 14 | c++ | 13 | 7% | ↓ 2 |
-| 15 | java | 13 | 7% | ↓ 7 |
+| 1 | python | 66 | 32% | ↑ 4 |
+| 2 | sql | 44 | 21% | ↑ 5 |
+| 3 | aws | 41 | 20% | ↑ 7 |
+| 4 | ci/cd | 37 | 18% | → 0 |
+| 5 | kubernetes | 36 | 17% | ↑ 16 |
+| 6 | llm | 33 | 16% | ↑ 3 |
+| 7 | azure | 31 | 15% | ↑ 9 |
+| 8 | linux | 29 | 14% | ↑ 5 |
+| 9 | docker | 24 | 12% | ↑ 8 |
+| 10 | gcp | 24 | 12% | ↑ 6 |
+| 11 | terraform | 23 | 11% | ↑ 5 |
+| 12 | devops | 22 | 11% | ↑ 5 |
+| 13 | git | 22 | 11% | ↑ 10 |
+| 14 | postgres | 19 | 9% | ↑ 11 |
+| 15 | agile | 16 | 8% | ↑ 1 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 42 |
-| devops | 33 |
-| backend | 30 |
-| data | 18 |
-| fullstack | 15 |
-| other | 15 |
+| devops | 58 |
+| ml/ai | 37 |
+| backend | 23 |
+| data | 19 |
+| product | 14 |
+| fullstack | 13 |
 | mobile | 12 |
-| product | 10 |
-| qa | 8 |
-| design | 7 |
+| other | 12 |
+| frontend | 7 |
+| design | 6 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 29 |
-| Us Only | 27 |
-| United Kingdom | 25 |
-| Netherlands | 22 |
-| France | 17 |
-| Switzerland | 17 |
-| Unknown | 16 |
-| Remote | 11 |
-| Uk Only | 4 |
-| Nederland | 3 |
+| Germany | 36 |
+| Switzerland | 27 |
+| France | 25 |
+| Us Only | 24 |
+| Remote | 21 |
+| Netherlands | 19 |
+| United Kingdom | 19 |
+| Uk Only | 6 |
+| Unknown | 3 |
+| Dietikon | 2 |
 
 ---
 
