@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-16
+# Skill Demand Radar — 2026-12-17
 
-- Jobs: **193**
+- Jobs: **178**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-15
+- Compared with: 2026-12-16
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 55 | 28% | ↓ 11 |
-| 2 | sql | 31 | 16% | ↓ 13 |
-| 3 | llm | 25 | 13% | ↓ 8 |
-| 4 | javascript | 24 | 12% | ↑ 15 |
-| 5 | ci/cd | 22 | 11% | ↓ 15 |
-| 6 | devops | 22 | 11% | → 0 |
-| 7 | agile | 20 | 10% | ↑ 4 |
-| 8 | html | 17 | 9% | ↑ 11 |
-| 9 | aws | 16 | 8% | ↓ 25 |
-| 10 | kubernetes | 16 | 8% | ↓ 20 |
-| 11 | azure | 15 | 8% | ↓ 16 |
-| 12 | git | 15 | 8% | ↓ 7 |
-| 13 | docker | 14 | 7% | ↓ 10 |
-| 14 | figma | 14 | 7% | ↑ 8 |
-| 15 | c++ | 12 | 6% | ↑ 6 |
+| 1 | python | 56 | 31% | ↑ 1 |
+| 2 | ci/cd | 26 | 15% | ↑ 4 |
+| 3 | sql | 24 | 13% | ↓ 7 |
+| 4 | azure | 22 | 12% | ↑ 7 |
+| 5 | typescript | 22 | 12% | ↑ 12 |
+| 6 | agile | 21 | 12% | ↑ 1 |
+| 7 | aws | 20 | 11% | ↑ 4 |
+| 8 | kubernetes | 20 | 11% | ↑ 4 |
+| 9 | react | 19 | 11% | ↑ 9 |
+| 10 | devops | 18 | 10% | ↓ 4 |
+| 11 | linux | 18 | 10% | ↑ 7 |
+| 12 | llm | 18 | 10% | ↓ 7 |
+| 13 | c++ | 16 | 9% | ↑ 4 |
+| 14 | git | 16 | 9% | ↑ 1 |
+| 15 | java | 15 | 8% | ↑ 4 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| backend | 45 |
-| ml/ai | 33 |
-| devops | 28 |
-| fullstack | 19 |
-| data | 13 |
-| product | 13 |
-| frontend | 11 |
-| design | 10 |
-| other | 8 |
-| mobile | 7 |
+| backend | 33 |
+| devops | 33 |
+| ml/ai | 23 |
+| mobile | 16 |
+| frontend | 15 |
+| fullstack | 13 |
+| data | 12 |
+| design | 11 |
+| other | 9 |
+| product | 9 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 32 |
-| Us Only | 23 |
-| France | 19 |
-| United Kingdom | 19 |
-| Unknown | 19 |
-| Netherlands | 17 |
-| Switzerland | 15 |
-| Remote | 10 |
+| United Kingdom | 25 |
+| Germany | 23 |
+| Us Only | 22 |
+| France | 17 |
+| Netherlands | 15 |
+| Switzerland | 11 |
+| Unknown | 9 |
+| Remote | 7 |
 | Asia | 6 |
-| Lausanne | 6 |
+| Uk Only | 6 |
 
 ---
 
