@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-18
+# Skill Demand Radar — 2026-12-19
 
-- Jobs: **181**
+- Jobs: **191**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-17
+- Compared with: 2026-12-18
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 69 | 38% | ↑ 13 |
-| 2 | kubernetes | 36 | 20% | ↑ 16 |
-| 3 | ci/cd | 33 | 18% | ↑ 7 |
-| 4 | llm | 29 | 16% | ↑ 11 |
-| 5 | sql | 29 | 16% | ↑ 5 |
-| 6 | aws | 25 | 14% | ↑ 5 |
-| 7 | c++ | 25 | 14% | ↑ 9 |
-| 8 | git | 23 | 13% | ↑ 7 |
-| 9 | docker | 22 | 12% | ↑ 11 |
-| 10 | typescript | 22 | 12% | → 0 |
-| 11 | gcp | 21 | 12% | ↑ 10 |
-| 12 | azure | 20 | 11% | ↓ 2 |
-| 13 | devops | 20 | 11% | ↑ 2 |
-| 14 | linux | 20 | 11% | ↑ 2 |
-| 15 | agile | 17 | 9% | ↓ 4 |
+| 1 | python | 64 | 34% | ↓ 5 |
+| 2 | azure | 30 | 16% | ↑ 10 |
+| 3 | llm | 30 | 16% | ↑ 1 |
+| 4 | ci/cd | 27 | 14% | ↓ 6 |
+| 5 | kubernetes | 27 | 14% | ↓ 9 |
+| 6 | aws | 26 | 14% | ↑ 1 |
+| 7 | sql | 26 | 14% | ↓ 3 |
+| 8 | devops | 20 | 10% | → 0 |
+| 9 | linux | 20 | 10% | → 0 |
+| 10 | agile | 19 | 10% | ↑ 2 |
+| 11 | gcp | 19 | 10% | ↓ 2 |
+| 12 | java | 19 | 10% | ↑ 6 |
+| 13 | typescript | 16 | 8% | ↓ 6 |
+| 14 | docker | 15 | 8% | ↓ 7 |
+| 15 | javascript | 15 | 8% | ↑ 1 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 41 |
-| ml/ai | 40 |
-| backend | 37 |
-| fullstack | 14 |
-| frontend | 11 |
+| devops | 36 |
+| backend | 32 |
+| ml/ai | 30 |
+| other | 17 |
+| fullstack | 16 |
+| mobile | 13 |
+| product | 13 |
+| qa | 12 |
+| frontend | 9 |
 | design | 8 |
-| mobile | 8 |
-| other | 8 |
-| data | 7 |
-| product | 4 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 26 |
-| Unknown | 24 |
+| Germany | 35 |
+| France | 25 |
 | Us Only | 24 |
+| Netherlands | 19 |
+| United Kingdom | 17 |
 | Switzerland | 15 |
-| Remote | 14 |
-| United Kingdom | 13 |
-| France | 12 |
-| Asia | 7 |
-| Netherlands | 7 |
-| Uk Only | 7 |
+| Remote | 13 |
+| Uk Only | 9 |
+| Asia | 6 |
+| Schweiz | 4 |
 
 ---
 
