@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-20
+# Skill Demand Radar — 2026-12-21
 
-- Jobs: **192**
+- Jobs: **193**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-19
+- Compared with: 2026-12-20
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 58 | 30% | ↓ 6 |
-| 2 | aws | 43 | 22% | ↑ 17 |
-| 3 | llm | 43 | 22% | ↑ 13 |
-| 4 | kubernetes | 41 | 21% | ↑ 14 |
-| 5 | ci/cd | 33 | 17% | ↑ 6 |
-| 6 | azure | 30 | 16% | → 0 |
-| 7 | gcp | 28 | 15% | ↑ 9 |
-| 8 | sql | 24 | 12% | ↓ 2 |
-| 9 | devops | 20 | 10% | → 0 |
-| 10 | linux | 19 | 10% | ↓ 1 |
-| 11 | java | 18 | 9% | ↓ 1 |
-| 12 | c++ | 17 | 9% | ↑ 5 |
-| 13 | terraform | 17 | 9% | ↑ 8 |
-| 14 | typescript | 17 | 9% | ↑ 1 |
-| 15 | agile | 16 | 8% | ↓ 3 |
+| 1 | python | 54 | 28% | ↓ 4 |
+| 2 | kubernetes | 36 | 19% | ↓ 5 |
+| 3 | aws | 34 | 18% | ↓ 9 |
+| 4 | llm | 34 | 18% | ↓ 9 |
+| 5 | ci/cd | 32 | 17% | ↓ 1 |
+| 6 | devops | 29 | 15% | ↑ 9 |
+| 7 | typescript | 24 | 12% | ↑ 7 |
+| 8 | sql | 23 | 12% | ↓ 1 |
+| 9 | linux | 22 | 11% | ↑ 3 |
+| 10 | azure | 21 | 11% | ↓ 9 |
+| 11 | docker | 19 | 10% | ↑ 3 |
+| 12 | agile | 18 | 9% | ↑ 2 |
+| 13 | terraform | 18 | 9% | ↑ 1 |
+| 14 | java | 17 | 9% | ↓ 1 |
+| 15 | react | 17 | 9% | ↑ 6 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 42 |
-| devops | 36 |
-| backend | 33 |
-| product | 21 |
-| mobile | 13 |
-| fullstack | 12 |
-| frontend | 8 |
-| other | 8 |
-| qa | 7 |
-| data | 6 |
+| devops | 48 |
+| ml/ai | 40 |
+| backend | 29 |
+| fullstack | 19 |
+| product | 13 |
+| data | 10 |
+| mobile | 10 |
+| design | 7 |
+| frontend | 7 |
+| other | 6 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 35 |
-| France | 24 |
-| Us Only | 21 |
-| Switzerland | 19 |
-| Netherlands | 18 |
-| Unknown | 15 |
-| United Kingdom | 14 |
-| Remote | 13 |
+| France | 29 |
+| Germany | 28 |
+| United Kingdom | 24 |
+| Us Only | 23 |
+| Switzerland | 21 |
+| Netherlands | 17 |
 | Uk Only | 8 |
-| United States | 5 |
+| United States | 6 |
+| Asia | 3 |
+| Unknown | 3 |
 
 ---
 
