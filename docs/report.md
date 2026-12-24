@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-23
+# Skill Demand Radar — 2026-12-24
 
-- Jobs: **203**
+- Jobs: **215**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-22
+- Compared with: 2026-12-23
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 62 | 31% | ↑ 6 |
-| 2 | sql | 46 | 23% | ↑ 17 |
-| 3 | ci/cd | 34 | 17% | ↓ 2 |
-| 4 | kubernetes | 28 | 14% | ↓ 10 |
-| 5 | devops | 27 | 13% | ↑ 5 |
-| 6 | aws | 26 | 13% | ↓ 13 |
-| 7 | agile | 24 | 12% | ↑ 2 |
-| 8 | azure | 23 | 11% | ↓ 7 |
-| 9 | java | 21 | 10% | ↑ 3 |
-| 10 | git | 19 | 9% | ↑ 3 |
-| 11 | docker | 18 | 9% | ↓ 1 |
-| 12 | linux | 18 | 9% | → 0 |
-| 13 | typescript | 18 | 9% | ↓ 4 |
-| 14 | llm | 17 | 8% | ↓ 19 |
-| 15 | terraform | 15 | 7% | ↓ 3 |
+| 1 | python | 92 | 43% | ↑ 30 |
+| 2 | ci/cd | 50 | 23% | ↑ 16 |
+| 3 | aws | 47 | 22% | ↑ 21 |
+| 4 | azure | 43 | 20% | ↑ 20 |
+| 5 | sql | 41 | 19% | ↓ 5 |
+| 6 | gcp | 39 | 18% | ↑ 26 |
+| 7 | llm | 38 | 18% | ↑ 21 |
+| 8 | kubernetes | 36 | 17% | ↑ 8 |
+| 9 | java | 33 | 15% | ↑ 12 |
+| 10 | agile | 29 | 13% | ↑ 5 |
+| 11 | devops | 25 | 12% | ↓ 2 |
+| 12 | docker | 20 | 9% | ↑ 2 |
+| 13 | snowflake | 19 | 9% | ↑ 15 |
+| 14 | typescript | 19 | 9% | ↑ 1 |
+| 15 | javascript | 18 | 8% | ↑ 5 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 40 |
-| backend | 31 |
-| ml/ai | 27 |
-| data | 25 |
-| product | 22 |
-| mobile | 16 |
-| fullstack | 15 |
-| other | 10 |
-| design | 6 |
-| frontend | 6 |
+| ml/ai | 49 |
+| devops | 33 |
+| backend | 24 |
+| fullstack | 24 |
+| product | 16 |
+| mobile | 15 |
+| other | 13 |
+| frontend | 12 |
+| data | 11 |
+| qa | 11 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 33 |
-| Germany | 30 |
-| France | 27 |
-| Switzerland | 20 |
-| Netherlands | 18 |
-| United Kingdom | 14 |
+| Us Only | 40 |
+| Germany | 32 |
+| France | 22 |
+| Netherlands | 21 |
+| United Kingdom | 20 |
+| Bavaria | 13 |
+| Switzerland | 10 |
 | Unknown | 9 |
-| Remote | 8 |
-| Asia | 5 |
-| United States | 5 |
+| Asia | 7 |
+| Remote | 6 |
 
 ---
 
