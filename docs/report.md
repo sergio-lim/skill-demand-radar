@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-25
+# Skill Demand Radar — 2026-12-26
 
-- Jobs: **199**
+- Jobs: **173**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-24
+- Compared with: 2026-12-25
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 66 | 33% | ↓ 26 |
-| 2 | llm | 34 | 17% | ↓ 4 |
-| 3 | aws | 32 | 16% | ↓ 15 |
-| 4 | sql | 30 | 15% | ↓ 11 |
-| 5 | azure | 28 | 14% | ↓ 15 |
-| 6 | kubernetes | 28 | 14% | ↓ 8 |
-| 7 | ci/cd | 26 | 13% | ↓ 24 |
-| 8 | gcp | 23 | 12% | ↓ 16 |
-| 9 | linux | 23 | 12% | ↑ 5 |
-| 10 | typescript | 22 | 11% | ↑ 3 |
-| 11 | java | 17 | 9% | ↓ 16 |
-| 12 | docker | 15 | 8% | ↓ 5 |
-| 13 | agile | 14 | 7% | ↓ 15 |
-| 14 | devops | 13 | 7% | ↓ 12 |
-| 15 | react | 13 | 7% | ↑ 4 |
+| 1 | python | 58 | 34% | ↓ 8 |
+| 2 | sql | 31 | 18% | ↑ 1 |
+| 3 | llm | 30 | 17% | ↓ 4 |
+| 4 | aws | 27 | 16% | ↓ 5 |
+| 5 | gcp | 27 | 16% | ↑ 4 |
+| 6 | kubernetes | 26 | 15% | ↓ 2 |
+| 7 | azure | 24 | 14% | ↓ 4 |
+| 8 | ci/cd | 24 | 14% | ↓ 2 |
+| 9 | linux | 23 | 13% | → 0 |
+| 10 | agile | 19 | 11% | ↑ 5 |
+| 11 | devops | 15 | 9% | ↑ 2 |
+| 12 | terraform | 15 | 9% | ↑ 2 |
+| 13 | java | 14 | 8% | ↓ 3 |
+| 14 | bash | 13 | 8% | ↑ 3 |
+| 15 | docker | 13 | 8% | ↓ 2 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 43 |
-| ml/ai | 42 |
-| backend | 29 |
-| fullstack | 19 |
-| data | 15 |
-| mobile | 13 |
-| product | 11 |
+| devops | 39 |
+| ml/ai | 33 |
+| backend | 32 |
+| fullstack | 16 |
+| data | 12 |
+| product | 12 |
+| frontend | 9 |
 | other | 9 |
-| frontend | 8 |
-| design | 5 |
+| mobile | 6 |
+| design | 3 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 41 |
-| Germany | 35 |
-| France | 25 |
-| United Kingdom | 23 |
-| Switzerland | 18 |
-| Netherlands | 15 |
+| Us Only | 37 |
+| Germany | 21 |
+| Switzerland | 20 |
+| France | 17 |
+| Netherlands | 16 |
+| Remote | 13 |
+| United Kingdom | 9 |
 | Unknown | 7 |
-| Remote | 6 |
 | Asia | 5 |
-| Battersea Power Station | 4 |
+| Schweiz | 3 |
 
 ---
 
