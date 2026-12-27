@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-26
+# Skill Demand Radar — 2026-12-27
 
-- Jobs: **173**
+- Jobs: **186**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-25
+- Compared with: 2026-12-26
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 58 | 34% | ↓ 8 |
-| 2 | sql | 31 | 18% | ↑ 1 |
-| 3 | llm | 30 | 17% | ↓ 4 |
-| 4 | aws | 27 | 16% | ↓ 5 |
-| 5 | gcp | 27 | 16% | ↑ 4 |
-| 6 | kubernetes | 26 | 15% | ↓ 2 |
-| 7 | azure | 24 | 14% | ↓ 4 |
-| 8 | ci/cd | 24 | 14% | ↓ 2 |
-| 9 | linux | 23 | 13% | → 0 |
-| 10 | agile | 19 | 11% | ↑ 5 |
-| 11 | devops | 15 | 9% | ↑ 2 |
-| 12 | terraform | 15 | 9% | ↑ 2 |
-| 13 | java | 14 | 8% | ↓ 3 |
-| 14 | bash | 13 | 8% | ↑ 3 |
-| 15 | docker | 13 | 8% | ↓ 2 |
+| 1 | python | 58 | 31% | → 0 |
+| 2 | sql | 35 | 19% | ↑ 4 |
+| 3 | llm | 33 | 18% | ↑ 3 |
+| 4 | ci/cd | 31 | 17% | ↑ 7 |
+| 5 | kubernetes | 31 | 17% | ↑ 5 |
+| 6 | linux | 30 | 16% | ↑ 7 |
+| 7 | azure | 28 | 15% | ↑ 4 |
+| 8 | aws | 26 | 14% | ↓ 1 |
+| 9 | gcp | 25 | 13% | ↓ 2 |
+| 10 | devops | 19 | 10% | ↑ 4 |
+| 11 | postgres | 19 | 10% | ↑ 7 |
+| 12 | agile | 16 | 9% | ↓ 3 |
+| 13 | java | 15 | 8% | ↑ 1 |
+| 14 | snowflake | 14 | 8% | ↑ 4 |
+| 15 | bash | 12 | 6% | ↓ 1 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 39 |
-| ml/ai | 33 |
-| backend | 32 |
-| fullstack | 16 |
-| data | 12 |
-| product | 12 |
-| frontend | 9 |
-| other | 9 |
-| mobile | 6 |
-| design | 3 |
+| devops | 50 |
+| ml/ai | 43 |
+| backend | 28 |
+| data | 20 |
+| fullstack | 13 |
+| other | 8 |
+| product | 8 |
+| frontend | 6 |
+| mobile | 5 |
+| qa | 3 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 37 |
-| Germany | 21 |
-| Switzerland | 20 |
-| France | 17 |
-| Netherlands | 16 |
-| Remote | 13 |
-| United Kingdom | 9 |
-| Unknown | 7 |
+| Germany | 36 |
+| Us Only | 33 |
+| United Kingdom | 26 |
+| Switzerland | 19 |
+| Remote | 18 |
+| France | 15 |
+| Netherlands | 15 |
 | Asia | 5 |
-| Schweiz | 3 |
+| Europe | 3 |
+| Canada | 2 |
 
 ---
 
