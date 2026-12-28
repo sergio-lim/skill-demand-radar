@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-27
+# Skill Demand Radar — 2026-12-28
 
-- Jobs: **186**
+- Jobs: **168**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-26
+- Compared with: 2026-12-27
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 58 | 31% | → 0 |
-| 2 | sql | 35 | 19% | ↑ 4 |
-| 3 | llm | 33 | 18% | ↑ 3 |
-| 4 | ci/cd | 31 | 17% | ↑ 7 |
-| 5 | kubernetes | 31 | 17% | ↑ 5 |
-| 6 | linux | 30 | 16% | ↑ 7 |
-| 7 | azure | 28 | 15% | ↑ 4 |
-| 8 | aws | 26 | 14% | ↓ 1 |
-| 9 | gcp | 25 | 13% | ↓ 2 |
-| 10 | devops | 19 | 10% | ↑ 4 |
-| 11 | postgres | 19 | 10% | ↑ 7 |
-| 12 | agile | 16 | 9% | ↓ 3 |
-| 13 | java | 15 | 8% | ↑ 1 |
-| 14 | snowflake | 14 | 8% | ↑ 4 |
-| 15 | bash | 12 | 6% | ↓ 1 |
+| 1 | python | 74 | 44% | ↑ 16 |
+| 2 | aws | 42 | 25% | ↑ 16 |
+| 3 | llm | 38 | 23% | ↑ 5 |
+| 4 | kubernetes | 34 | 20% | ↑ 3 |
+| 5 | sql | 33 | 20% | ↓ 2 |
+| 6 | azure | 31 | 18% | ↑ 3 |
+| 7 | ci/cd | 30 | 18% | ↓ 1 |
+| 8 | gcp | 28 | 17% | ↑ 3 |
+| 9 | devops | 21 | 12% | ↑ 2 |
+| 10 | agile | 20 | 12% | ↑ 4 |
+| 11 | linux | 19 | 11% | ↓ 11 |
+| 12 | terraform | 19 | 11% | ↑ 9 |
+| 13 | java | 18 | 11% | ↑ 3 |
+| 14 | node | 14 | 8% | ↑ 4 |
+| 15 | docker | 13 | 8% | ↑ 2 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 50 |
-| ml/ai | 43 |
-| backend | 28 |
-| data | 20 |
-| fullstack | 13 |
-| other | 8 |
+| ml/ai | 50 |
+| devops | 48 |
+| backend | 25 |
+| data | 9 |
+| fullstack | 8 |
 | product | 8 |
-| frontend | 6 |
-| mobile | 5 |
+| other | 7 |
+| frontend | 4 |
+| mobile | 4 |
 | qa | 3 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 36 |
-| Us Only | 33 |
-| United Kingdom | 26 |
-| Switzerland | 19 |
-| Remote | 18 |
-| France | 15 |
+| Us Only | 32 |
+| United Kingdom | 27 |
+| Germany | 21 |
+| France | 17 |
 | Netherlands | 15 |
+| Switzerland | 15 |
+| Remote | 11 |
 | Asia | 5 |
 | Europe | 3 |
-| Canada | 2 |
+| Unknown | 3 |
 
 ---
 
