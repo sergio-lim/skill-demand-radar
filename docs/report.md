@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-29
+# Skill Demand Radar — 2026-12-30
 
-- Jobs: **167**
+- Jobs: **195**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-28
+- Compared with: 2026-12-29
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 65 | 39% | ↓ 9 |
-| 2 | ci/cd | 37 | 22% | ↑ 7 |
-| 3 | aws | 35 | 21% | ↓ 7 |
-| 4 | sql | 33 | 20% | → 0 |
-| 5 | kubernetes | 31 | 19% | ↓ 3 |
-| 6 | llm | 30 | 18% | ↓ 8 |
-| 7 | gcp | 26 | 16% | ↓ 2 |
-| 8 | azure | 22 | 13% | ↓ 9 |
-| 9 | docker | 20 | 12% | ↑ 7 |
-| 10 | java | 18 | 11% | → 0 |
-| 11 | postgres | 18 | 11% | ↑ 6 |
-| 12 | linux | 17 | 10% | ↓ 2 |
-| 13 | typescript | 16 | 10% | ↑ 6 |
-| 14 | terraform | 14 | 8% | ↓ 5 |
-| 15 | devops | 13 | 8% | ↓ 8 |
+| 1 | python | 57 | 29% | ↓ 8 |
+| 2 | kubernetes | 30 | 15% | ↓ 1 |
+| 3 | ci/cd | 29 | 15% | ↓ 8 |
+| 4 | llm | 28 | 14% | ↓ 2 |
+| 5 | aws | 27 | 14% | ↓ 8 |
+| 6 | linux | 27 | 14% | ↑ 10 |
+| 7 | sql | 23 | 12% | ↓ 10 |
+| 8 | azure | 22 | 11% | → 0 |
+| 9 | docker | 20 | 10% | → 0 |
+| 10 | gcp | 20 | 10% | ↓ 6 |
+| 11 | devops | 15 | 8% | ↑ 2 |
+| 12 | java | 14 | 7% | ↓ 4 |
+| 13 | agile | 13 | 7% | ↑ 3 |
+| 14 | c++ | 13 | 7% | ↑ 9 |
+| 15 | terraform | 12 | 6% | ↓ 2 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 39 |
-| ml/ai | 34 |
-| backend | 25 |
-| fullstack | 18 |
-| mobile | 12 |
-| other | 11 |
-| product | 10 |
+| devops | 53 |
+| ml/ai | 36 |
+| backend | 30 |
+| mobile | 24 |
+| fullstack | 14 |
+| product | 12 |
 | data | 8 |
+| other | 7 |
 | design | 5 |
-| frontend | 3 |
+| qa | 4 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 32 |
-| Us Only | 32 |
-| United Kingdom | 22 |
-| Netherlands | 17 |
-| France | 14 |
-| Switzerland | 13 |
-| Remote | 11 |
+| Germany | 47 |
+| Us Only | 36 |
+| France | 21 |
+| Netherlands | 19 |
+| United Kingdom | 18 |
+| Switzerland | 9 |
+| Remote | 8 |
+| Unknown | 6 |
 | Asia | 5 |
-| Unknown | 5 |
-| Europe | 4 |
+| Europe | 3 |
 
 ---
 
