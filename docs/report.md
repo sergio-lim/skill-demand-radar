@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-30
+# Skill Demand Radar — 2026-12-31
 
-- Jobs: **195**
+- Jobs: **202**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-29
+- Compared with: 2026-12-30
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 57 | 29% | ↓ 8 |
-| 2 | kubernetes | 30 | 15% | ↓ 1 |
-| 3 | ci/cd | 29 | 15% | ↓ 8 |
-| 4 | llm | 28 | 14% | ↓ 2 |
-| 5 | aws | 27 | 14% | ↓ 8 |
-| 6 | linux | 27 | 14% | ↑ 10 |
-| 7 | sql | 23 | 12% | ↓ 10 |
+| 1 | python | 70 | 35% | ↑ 13 |
+| 2 | llm | 40 | 20% | ↑ 12 |
+| 3 | sql | 31 | 15% | ↑ 8 |
+| 4 | kubernetes | 30 | 15% | → 0 |
+| 5 | linux | 29 | 14% | ↑ 2 |
+| 6 | aws | 28 | 14% | ↑ 1 |
+| 7 | devops | 28 | 14% | ↑ 13 |
 | 8 | azure | 22 | 11% | → 0 |
-| 9 | docker | 20 | 10% | → 0 |
-| 10 | gcp | 20 | 10% | ↓ 6 |
-| 11 | devops | 15 | 8% | ↑ 2 |
-| 12 | java | 14 | 7% | ↓ 4 |
-| 13 | agile | 13 | 7% | ↑ 3 |
-| 14 | c++ | 13 | 7% | ↑ 9 |
-| 15 | terraform | 12 | 6% | ↓ 2 |
+| 9 | ci/cd | 20 | 10% | ↓ 9 |
+| 10 | terraform | 20 | 10% | ↑ 8 |
+| 11 | agile | 17 | 8% | ↑ 4 |
+| 12 | bash | 17 | 8% | ↑ 6 |
+| 13 | docker | 15 | 7% | ↓ 5 |
+| 14 | snowflake | 15 | 7% | ↑ 11 |
+| 15 | typescript | 15 | 7% | ↑ 6 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| devops | 53 |
-| ml/ai | 36 |
-| backend | 30 |
-| mobile | 24 |
-| fullstack | 14 |
-| product | 12 |
-| data | 8 |
-| other | 7 |
-| design | 5 |
-| qa | 4 |
+| ml/ai | 51 |
+| devops | 41 |
+| data | 25 |
+| backend | 24 |
+| product | 13 |
+| fullstack | 12 |
+| other | 12 |
+| mobile | 11 |
+| frontend | 7 |
+| design | 4 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Germany | 47 |
 | Us Only | 36 |
-| France | 21 |
-| Netherlands | 19 |
-| United Kingdom | 18 |
-| Switzerland | 9 |
-| Remote | 8 |
-| Unknown | 6 |
+| Germany | 27 |
+| France | 22 |
+| Switzerland | 21 |
+| United Kingdom | 21 |
+| Remote | 19 |
+| Netherlands | 11 |
+| Nederland | 8 |
 | Asia | 5 |
-| Europe | 3 |
+| Hybrid | 5 |
 
 ---
 
