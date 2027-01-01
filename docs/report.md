@@ -1,58 +1,58 @@
-# Skill Demand Radar — 2026-12-31
+# Skill Demand Radar — 2027-01-01
 
-- Jobs: **202**
+- Jobs: **208**
 - Sources: arbeitnow, remoteok
-- Compared with: 2026-12-30
+- Compared with: 2026-12-31
 
 ## Top 15 skills
 
 | # | Skill | Count | Share | Delta |
 |--:|:------|------:|------:|:------|
-| 1 | python | 70 | 35% | ↑ 13 |
-| 2 | llm | 40 | 20% | ↑ 12 |
-| 3 | sql | 31 | 15% | ↑ 8 |
-| 4 | kubernetes | 30 | 15% | → 0 |
-| 5 | linux | 29 | 14% | ↑ 2 |
-| 6 | aws | 28 | 14% | ↑ 1 |
-| 7 | devops | 28 | 14% | ↑ 13 |
-| 8 | azure | 22 | 11% | → 0 |
-| 9 | ci/cd | 20 | 10% | ↓ 9 |
-| 10 | terraform | 20 | 10% | ↑ 8 |
-| 11 | agile | 17 | 8% | ↑ 4 |
-| 12 | bash | 17 | 8% | ↑ 6 |
-| 13 | docker | 15 | 7% | ↓ 5 |
-| 14 | snowflake | 15 | 7% | ↑ 11 |
-| 15 | typescript | 15 | 7% | ↑ 6 |
+| 1 | python | 75 | 36% | ↑ 5 |
+| 2 | kubernetes | 41 | 20% | ↑ 11 |
+| 3 | ci/cd | 38 | 18% | ↑ 18 |
+| 4 | llm | 37 | 18% | ↓ 3 |
+| 5 | linux | 33 | 16% | ↑ 4 |
+| 6 | azure | 31 | 15% | ↑ 9 |
+| 7 | aws | 29 | 14% | ↑ 1 |
+| 8 | devops | 25 | 12% | ↓ 3 |
+| 9 | docker | 25 | 12% | ↑ 10 |
+| 10 | sql | 25 | 12% | ↓ 6 |
+| 11 | postgres | 23 | 11% | ↑ 11 |
+| 12 | typescript | 22 | 11% | ↑ 7 |
+| 13 | agile | 20 | 10% | ↑ 3 |
+| 14 | gcp | 20 | 10% | ↑ 6 |
+| 15 | git | 20 | 10% | ↑ 14 |
 
 ## Roles
 
 | Role | Count |
 |:-----|------:|
-| ml/ai | 51 |
-| devops | 41 |
-| data | 25 |
+| devops | 56 |
+| ml/ai | 48 |
 | backend | 24 |
-| product | 13 |
-| fullstack | 12 |
-| other | 12 |
+| data | 19 |
+| product | 15 |
+| fullstack | 14 |
 | mobile | 11 |
-| frontend | 7 |
-| design | 4 |
+| frontend | 6 |
+| other | 6 |
+| qa | 6 |
 
 ## Countries
 
 | Country | Count |
 |:--------|------:|
-| Us Only | 36 |
-| Germany | 27 |
-| France | 22 |
-| Switzerland | 21 |
-| United Kingdom | 21 |
-| Remote | 19 |
-| Netherlands | 11 |
-| Nederland | 8 |
-| Asia | 5 |
-| Hybrid | 5 |
+| Us Only | 39 |
+| Germany | 34 |
+| United Kingdom | 23 |
+| Switzerland | 22 |
+| France | 21 |
+| Netherlands | 16 |
+| Remote | 16 |
+| Hybrid | 6 |
+| Unknown | 6 |
+| Nederland | 5 |
 
 ---
 
